@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Jayashree 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffe6f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+.box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+}
+h1 {
+    color: #ff3366;
+    font-size: 22px;
+}
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 10px;
+}
+#yes {
+    background: #ff3366;
+    color: white;
+}
+#no {
+    background: #cccccc;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h1>Jayashree 💕<br>তুমি কি আমার Valentine হবে? 🌹</h1>
+<button id="yes" onclick="yesClicked()">হ্যাঁ ❤️</button>
+<button id="no" onclick="noClicked()">না 🙈</button>
+</div>
+
+<script>
+let noCount = 0;
+const noTexts = [
+"আমি চকলেট দেব 🍫",
+"তোমাকে বাইকে ঘুরাতে নিয়ে যাব 🚲",
+"তোমার পছন্দের খাবার খাওয়াব 🍕",
+"সারাজীবন হাসিয়ে রাখব 🥺💖"
+];
+function noClicked() {
+    const noBtn = document.getElementById("no");
+    if (noCount < noTexts.length) {
+        noBtn.innerText = noTexts[noCount];
+        noCount++;
+    } else {
+        noBtn.style.display = "none";
+    }
+}
+function yesClicked() {
+    document.body.innerHTML =
+    "<h1 style='text-align:center;color:#ff3366'>Yayyy Jayashree! 💖🥰<br>আজ থেকে তুমি আমার Valentine 🌹</h1>";
+}
+</script>
+</body>
+</html>
